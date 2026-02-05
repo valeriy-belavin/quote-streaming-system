@@ -1,0 +1,12 @@
+[workspace]
+members = [
+    "crates/quote_server",
+    "crates/quote_client",
+]
+
+[profile.dev]
+opt-level = 0
+
+[profile.release]
+lto = true
+opt-level = 3
